@@ -1,0 +1,4 @@
+.DS_Store
+Thumbs.db
+SECURITY_AUDIT_*.md
+!examples/SECURITY_AUDIT_SAMPLE.md

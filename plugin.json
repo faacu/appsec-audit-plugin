@@ -1,0 +1,12 @@
+{
+	"name": "appsec-audit",
+	"displayName": "AppSec Audit",
+	"description": "Standardizes pre-production application security audits (/security-audit) and converts audit findings into an actionable remediation backlog (/security-tasks) across company repositories.",
+	"version": "1.0.0",
+	"logo": "assets/logo.png",
+	"suggestedPrompts": [
+		"/security-audit",
+		"/security-tasks",
+		"Run a pre-production security audit on this repository"
+	]
+}
