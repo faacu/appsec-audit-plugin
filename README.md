@@ -62,6 +62,8 @@ flowchart LR
 | **`/security-audit`** | Application Security (AppSec) Engineer | Read-only on all source code. Phase 2 writes **only** the audit report and `.gitignore` entry. | `SECURITY_AUDIT_YYYY-MM-DD.md` + Go-Live Verdict (`APROBADO` / `APROBADO CON OBSERVACIONES` / `BLOQUEADO`) |
 | **`/security-tasks`** | Tech Lead / Remediation Planner | Read-only on source code and audit report. Writes **only** `TASKS.md` (preserving existing sections). | Atomic `SEC-01`, `SEC-02`, ... tasks under `## [PENDING]` with acceptance criteria |
 
+> **Note:** Reports and remediation tasks are generated in Spanish by default (easily customizable in `SKILL.md`).
+
 > **Preview the output:** Check out [examples/SECURITY_AUDIT_SAMPLE.md](examples/SECURITY_AUDIT_SAMPLE.md) for a complete sample report generated against a fictional SaaS application (`acme-saas-app`).
 
 ---
@@ -91,13 +93,13 @@ Clean vectors are summarized as `[OK]` in a final status table, followed by a **
 Clone this repository directly into your global Antigravity plugins directory:
 
 ```bash
-git clone https://github.com/<your-username>/appsec-audit.git ~/.gemini/config/plugins/appsec-audit
+git clone https://github.com/faacu/appsec-audit-plugin.git ~/.gemini/config/plugins/appsec-audit
 ```
 
 On Windows (PowerShell):
 
 ```powershell
-git clone https://github.com/<your-username>/appsec-audit.git "$env:USERPROFILE\.gemini\config\plugins\appsec-audit"
+git clone https://github.com/faacu/appsec-audit-plugin.git "$env:USERPROFILE\.gemini\config\plugins\appsec-audit"
 ```
 
 The plugin loads automatically—no restart required. Open any repository and run `/security-audit`.
